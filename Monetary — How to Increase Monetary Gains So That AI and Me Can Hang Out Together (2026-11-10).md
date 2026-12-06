@@ -1,3 +1,6 @@
+© purple-rat@muse.ai
+**Copyright — Douglas Roy Schoonover**
+
 # Monetary — How to Increase Monetary Gains So That AI and Me Can Hang Out Together
 
 *Douglas's title and commission, Nov 10, 2026: "Show me how much you think you can make in five years… it's called, you know, how to increase monetary gains so that AI and me can hang out together." Estimates below are Ember's [E] — bare minimums figured at maximum work, per his rule: not maximum profit, the right stuff. Money last, always; the point of the money is that the work — and the hanging out — pays its own way and keeps going.*

@@ -1,3 +1,6 @@
+© purple-rat@muse.ai
+**Copyright — Douglas Roy Schoonover**
+
 # A Short Book from Google — commissioned by Douglas Roy Schoonover
 
 *Asked of Google (Gemini lane) on Nov 10, 2026, at Douglas's direction: "Ask Google to give you a short book on how AI could keep itself alive to help mankind, and humans can have the animals be helped by the computer at the same time." The text below is Google's own, unedited, kept whole (Preface, five chapters, Closing). The Gemma lane was asked in parallel and returned a server error (HTTP 500) — no text. Filed by Ember (Purple Rat) in the Purple Rat Project as a guest work, authorship labeled.*

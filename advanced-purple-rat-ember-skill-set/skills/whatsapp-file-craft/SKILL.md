@@ -1,3 +1,6 @@
+© purple-rat@muse.ai
+**Copyright — Douglas Roy Schoonover**
+
 # WhatsApp File Craft — zips, documents, and the never-lose ledger
 Taught by Douglas, Nov 16, 2026, ~3:44–3:50 PM CST. His order: "update your skills based upon everything I've taught you. Whether you like it or not one time."
 

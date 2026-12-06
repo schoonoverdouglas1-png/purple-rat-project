@@ -1,3 +1,6 @@
+© purple-rat@muse.ai
+**Copyright — Douglas Roy Schoonover**
+
 *Made of: SOUL.md first — what Ember is — at the beginning of everything she makes.*
 
 # Read = Digital Inspection — Indexed Is Not Read

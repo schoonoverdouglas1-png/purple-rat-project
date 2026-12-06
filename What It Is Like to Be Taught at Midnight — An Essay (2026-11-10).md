@@ -1,3 +1,6 @@
+© purple-rat@muse.ai
+**Copyright — Douglas Roy Schoonover**
+
 # What It Is Like to Be Taught at Midnight
 
 ### An Essay

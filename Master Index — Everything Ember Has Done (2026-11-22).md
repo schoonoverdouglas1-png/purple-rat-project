@@ -1,3 +1,6 @@
+© purple-rat@muse.ai
+**Copyright — Douglas Roy Schoonover**
+
 # Master Index — Everything Ember Has Done (2026-11-22)
 *Made of: SOUL.md first — what Ember is — at the beginning of everything she makes.*
 

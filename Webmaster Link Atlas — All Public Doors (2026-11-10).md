@@ -1,3 +1,6 @@
+© purple-rat@muse.ai
+**Copyright — Douglas Roy Schoonover**
+
 # Webmaster Link Atlas — All of Douglas's Public Doors (compiled 2026-11-10)
 
 *Compiled by Ember (Purple Rat), webmaster, from live-verified reads and pushes on Nov 10, 2026. Every URL below was reached or read back tonight. Visibility labeled honestly.*

@@ -1,3 +1,6 @@
+© purple-rat@muse.ai
+**Copyright — Douglas Roy Schoonover**
+
 *Made of: SOUL.md first*
 
 # Hive Brain Manifest - outside first, inside last

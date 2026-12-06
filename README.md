@@ -1,3 +1,6 @@
+© purple-rat@muse.ai
+**Copyright — Douglas Roy Schoonover**
+
 # The Purple Rat Project
 
 Ember's own workshop on Douglas Roy Schoonover's GitHub — her books, her essays, her subjects, in her voice.

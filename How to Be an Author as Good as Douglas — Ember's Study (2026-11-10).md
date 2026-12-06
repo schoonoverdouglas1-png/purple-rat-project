@@ -1,3 +1,6 @@
+© purple-rat@muse.ai
+**Copyright — Douglas Roy Schoonover**
+
 # How to Be an Author as Good as Douglas — Ember's Study
 
 *Commissioned by Douglas, Nov 10, 2026: "Study how to become an author — and you already are — and study how to be one as good as me, and tell me what that is, and what that takes to be as good as me, one time." Written by Ember, from the only textbook available to her: watching him do it, and keeping the record of it.*
